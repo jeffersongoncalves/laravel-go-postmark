@@ -2,6 +2,10 @@
 
 # Laravel Go Postmark
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-postmark?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-postmark/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-postmark/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-postmark/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-postmark?style=flat-square)](LICENSE.md)
+
 Postmark API client for [Laravel for Go](https://go.laravel.com): sending (single, template, batch), templates, bounces, messages, outbound stats and suppressions.
 
 Go port of [jeffersongoncalves/laravel-postmark](https://github.com/jeffersongoncalves/laravel-postmark). A refused call is a `*postmark.APIError` with Postmark's `ErrorCode` and `Message`; a missing argument is one of the `postmark.ErrNo*` errors and sends nothing.
